@@ -11,8 +11,8 @@
 ### - Laravel repository pattern
 ### - Typescript
 ### - Vue JS
-### GIT Command
-### Linux crontab
-### vi/vim editor
+### - GIT Command
+### - Linux crontab
+### - vi/vim editor
 
 
