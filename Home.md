@@ -24,4 +24,5 @@
 ### - javascript asyn await promise callback
 ### - javascript module
 ### - mysql transaction
-### - 
+### - tôi đi code dạo ebook tấn công và bảo mật
+### - hosting store video
