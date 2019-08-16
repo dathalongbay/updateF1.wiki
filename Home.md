@@ -18,4 +18,7 @@
 ### - laravel event
 ### - laravel queue
 ### - tích hợp rabbitMQ vào laravel
+### - laravel excel
+### - laravel JWT
+### - laravel restful
 
