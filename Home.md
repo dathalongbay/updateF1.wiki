@@ -7,4 +7,8 @@
 ### Tích hợp postgreSQL với laravel
 ### Tích hợp mysql với laravel
 ### Tích hợp mongodb với laravel
+### Sử dụng GULP trong laravel
+### Laravel repository pattern
+### Typescript
+### Vue JS
 
