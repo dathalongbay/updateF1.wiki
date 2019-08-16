@@ -14,5 +14,8 @@
 ### - GIT Command
 ### - Linux crontab
 ### - vi/vim editor
-
+### - tích hợp pusher vào laravel
+### - laravel event
+### - laravel queue
+### - tích hợp rabbitMQ vào laravel
 
