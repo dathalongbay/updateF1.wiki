@@ -2,13 +2,13 @@
 ### Every week every new tech
 ### Áp dụng vào laravel
 ### Laravel 
-### Tích hợp redis với laravel
-### Tích hợp elasticsearch với laravel
-### Tích hợp postgreSQL với laravel
-### Tích hợp mysql với laravel
-### Tích hợp mongodb với laravel
-### Sử dụng GULP trong laravel
-### Laravel repository pattern
-### Typescript
-### Vue JS
+### - Tích hợp redis với laravel
+### - Tích hợp elasticsearch với laravel
+### - Tích hợp postgreSQL với laravel
+### - Tích hợp mysql với laravel
+### - Tích hợp mongodb với laravel
+### - Sử dụng GULP trong laravel
+### - Laravel repository pattern
+### - Typescript
+### - Vue JS
 
