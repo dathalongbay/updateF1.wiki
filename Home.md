@@ -26,3 +26,4 @@
 ### - mysql transaction
 ### - tôi đi code dạo ebook tấn công và bảo mật
 ### - hosting store video
+### https://thachpham.com/linux-webserver/phan-quyen-tap-tin-thu-muc-linux.html
